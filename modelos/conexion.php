@@ -1,4 +1,3 @@
-//Archivo de la conexion
 <?php
 class Conexion
 {

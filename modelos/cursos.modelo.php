@@ -1,4 +1,3 @@
-//Archivo que interactua con la base de datos, especificamente con la tabla de cursos
 <?php
 
 require_once "conexion.php";

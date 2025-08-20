@@ -1,4 +1,3 @@
-// En este archivo se maneja la logica para gestionar los clientes
 <?php
 
 class ControladorClientes

@@ -1,4 +1,3 @@
-// Logica para gestionar los controladores.
 <?php
 
 class ControladorCursos

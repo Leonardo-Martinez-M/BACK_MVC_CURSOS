@@ -1,4 +1,3 @@
-//Controlador que proporciona todas las rutas.
 <?php
 class ControladorRutas
 {
